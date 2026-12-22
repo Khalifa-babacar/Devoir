@@ -23,8 +23,8 @@ function FilmCard({ film, onFavori, onSupprimer }) {
   const douceur = "all 0.8s ease-in-out";
 
   const source = film.image.startsWith("/")
-    ? import.meta.env.BASE_URL + film.image.slice(1)
-    : film.image;
+    ? film.image
+    : import.meta.env.BASE_URL + film.image;
 
   return (
     <div className="card h-100 border-0 shadow overflow-hidden">
